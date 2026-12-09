@@ -113,15 +113,15 @@ Technology excites me, and I enjoy exploring new tools, writing clean architectu
 
 ```text
 🌞 Morning                5971 commits        ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
-🌆 Daytime                12917 commits       █████████████░░░░░░░░░░░░   53.63 % 
-🌃 Evening                3667 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
+🌆 Daytime                12923 commits       █████████████░░░░░░░░░░░░   53.64 % 
+🌃 Evening                3667 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
 🌙 Night                  1529 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
 Monday                   4442 commits        █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-Tuesday                  3863 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
+Tuesday                  3869 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
 Wednesday                5540 commits        ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
 Thursday                 5321 commits        ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
 Friday                   3356 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
@@ -136,53 +136,52 @@ Sunday                   1007 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Java                     2 hrs 52 mins       █████░░░░░░░░░░░░░░░░░░░░   21.93 % 
-Markdown                 2 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
-Other                    2 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
-YAML                     1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
-Docker                   1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+Java                     2 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   25.15 % 
+Markdown                 2 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   24.07 % 
+Other                    1 hr 36 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
+YAML                     1 hr 30 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+Bash                     44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 9 mins        █████████████████░░░░░░░░   69.90 % 
-Antigravity IDE          3 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   30.10 % 
+Claude Code              7 hrs 10 mins       █████████████████░░░░░░░░   66.96 % 
+Antigravity IDE          3 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   33.04 % 
 
 🐱‍💻 Projects: 
-loyalty-service-backend  6 hrs 55 mins       █████████████░░░░░░░░░░░░   52.90 % 
-scratch-2026-12-05-dd47b02 hrs               ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-reward-voucher-backend-se1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-tsel-prestige-backend-app51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
-e2e-infra                43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+loyalty-service-backend  7 hrs 22 mins       █████████████████░░░░░░░░   68.77 % 
+scratch-2026-12-05-dd47b02 hrs               █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
+reward-voucher-backend-se1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+scratch-2026-12-06-8e3fe910 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+scratch-2026-12-03-3327975 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
 
 💻 Operating System: 
-Windows                  12 hrs 38 mins      ████████████████████████░   96.57 % 
-WSL                      26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+Windows                  10 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 50 mins (75.19%)
+⏱ AI Coding Time: 7 hrs 12 mins (67.28%)
 
-✍️ 4,815 lines written by AI, 380 lines written by hand (92.69% AI-written)
+✍️ 4,444 lines written by AI, 384 lines written by hand (92.05% AI-written)
 
-🔤 2,526,707 Input Tokens, 783,323 Output Tokens
+🔤 2,010,175 Input Tokens, 602,501 Output Tokens
 
-💵 $44.85 Estimated AI Cost This Week
+💵 $33.76 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 98 AI Prompts
+🧠 10 AI Sessions, 67 AI Prompts
 
-Opus                     4,588 lines         ███████████████████████░░   93.37 % 
-Sonnet                   326 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
+Opus                     4,217 lines         ███████████████████████░░   92.82 % 
+Sonnet                   326 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.69% of written lines came from AI
-📄 Detailed Prompter — average 575 characters per prompt
+🤖 AI-Driven — 92.05% of written lines came from AI
+📄 Detailed Prompter — average 777 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 11.9% of changed lines were hand-edited
+🚀 High AI Trust — 12.84% of changed lines were hand-edited
 ```
 
 
- Last Updated on 08/12/2026 05:39:23 UTC
+ Last Updated on 09/12/2026 02:24:47 UTC
 <!--END_SECTION:waka-->
 
 ---
