@@ -115,16 +115,16 @@ Technology excites me, and I enjoy exploring new tools, writing clean architectu
 🌞 Morning                5949 commits        ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
 🌆 Daytime                12903 commits       █████████████░░░░░░░░░░░░   53.63 % 
 🌃 Evening                3666 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-🌙 Night                  1541 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+🌙 Night                  1542 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   4433 commits        █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
+Monday                   4433 commits        █████░░░░░░░░░░░░░░░░░░░░   18.42 % 
 Tuesday                  3840 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
 Wednesday                5544 commits        ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
 Thursday                 5327 commits        ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
-Friday                   3348 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
+Friday                   3349 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
 Saturday                 557 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 Sunday                   1010 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
 ```
@@ -136,52 +136,52 @@ Sunday                   1010 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 7 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   30.93 % 
-Text                     4 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-TypeScript               3 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
-Go                       2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
-Java                     1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+Markdown                 6 hrs 9 mins        ████████░░░░░░░░░░░░░░░░░   30.28 % 
+Text                     3 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
+TypeScript               2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
+Go                       2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+Java                     1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
 
 🔥 Editors: 
-Claude Code              19 hrs 16 mins      ███████████████████░░░░░░   77.19 % 
-VS Code                  5 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   22.81 % 
+Claude Code              15 hrs 13 mins      ███████████████████░░░░░░   74.91 % 
+VS Code                  5 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   25.09 % 
 
 🐱‍💻 Projects: 
-loyalty-service-backend  5 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
-gift-voucher-service     5 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   21.24 % 
-remotion                 4 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   19.98 % 
-Terlahir Kembali Dulu Pur3 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-gift-voucher-api         2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
+gift-voucher-service     5 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   26.10 % 
+remotion                 4 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
+Terlahir Kembali Dulu Pur3 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+gift-voucher-api         2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
+loyalty-service-backend  2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
 
 💻 Operating System: 
-Windows                  24 hrs 57 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 32 mins (78.25%)
+⏱ AI Coding Time: 15 hrs 28 mins (76.17%)
 
-✍️ 16,452 lines written by AI, 986 lines written by hand (94.35% AI-written)
+✍️ 14,784 lines written by AI, 890 lines written by hand (94.32% AI-written)
 
-🔤 7,724,005 Input Tokens, 1,611,488 Output Tokens
+🔤 6,577,399 Input Tokens, 1,319,517 Output Tokens
 
-💵 $134.64 Estimated AI Cost This Week
+💵 $111.31 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 234 AI Prompts
+🧠 28 AI Sessions, 190 AI Prompts
 
-Opus                     16,592 lines        █████████████████████████   100.00 % 
+Opus                     14,821 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.35% of written lines came from AI
-📚 Verbose Prompter — average 4,299 characters per prompt
+🤖 AI-Driven — 94.32% of written lines came from AI
+📚 Verbose Prompter — average 3,124 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 5.7% of changed lines were hand-edited
+🚀 High AI Trust — 5.75% of changed lines were hand-edited
 ```
 
 
- Last Updated on 17/12/2026 21:03:58 UTC
+ Last Updated on 18/12/2026 21:03:25 UTC
 <!--END_SECTION:waka-->
 
 ---
