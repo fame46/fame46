@@ -107,26 +107,26 @@ Technology excites me, and I enjoy exploring new tools, writing clean architectu
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.08%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.13%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5949 commits        ██████░░░░░░░░░░░░░░░░░░░   24.72 % 
-🌆 Daytime                12903 commits       █████████████░░░░░░░░░░░░   53.63 % 
-🌃 Evening                3666 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-🌙 Night                  1543 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+🌞 Morning                5983 commits        ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
+🌆 Daytime                12986 commits       █████████████░░░░░░░░░░░░   53.68 % 
+🌃 Evening                3675 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
+🌙 Night                  1547 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   4433 commits        █████░░░░░░░░░░░░░░░░░░░░   18.42 % 
-Tuesday                  3840 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
-Wednesday                5544 commits        ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
-Thursday                 5327 commits        ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
-Friday                   3349 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-Saturday                 558 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
-Sunday                   1010 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Monday                   4461 commits        █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
+Tuesday                  3873 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
+Wednesday                5568 commits        ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
+Thursday                 5343 commits        ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
+Friday                   3375 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
+Saturday                 559 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+Sunday                   1012 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
 ```
 
 
@@ -136,52 +136,51 @@ Sunday                   1010 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Markdown                 6 hrs 9 mins        ████████░░░░░░░░░░░░░░░░░   30.28 % 
-Text                     3 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
-TypeScript               2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-Go                       2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-Java                     1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
+Markdown                 5 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   33.71 % 
+Text                     3 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
+Go                       2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
+Java                     1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
+TypeScript               1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 13 mins      ███████████████████░░░░░░   74.91 % 
-VS Code                  5 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   25.09 % 
+Claude Code              12 hrs 19 mins      ██████████████████░░░░░░░   70.75 % 
+VS Code                  5 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.25 % 
 
 🐱‍💻 Projects: 
-gift-voucher-service     5 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   26.10 % 
-remotion                 4 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
-Terlahir Kembali Dulu Pur3 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
-gift-voucher-api         2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
-loyalty-service-backend  2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+gift-voucher-service     5 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   30.42 % 
+Terlahir Kembali Dulu Pur3 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   19.24 % 
+remotion                 2 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+gift-voucher-api         2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+loyalty-service-backend  2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
 
 💻 Operating System: 
-Windows                  20 hrs 18 mins      █████████████████████████   100.00 % 
+Windows                  17 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 28 mins (76.17%)
+⏱ AI Coding Time: 12 hrs 35 mins (72.22%)
 
-✍️ 14,784 lines written by AI, 890 lines written by hand (94.32% AI-written)
+✍️ 10,633 lines written by AI, 890 lines written by hand (92.28% AI-written)
 
-🔤 6,577,399 Input Tokens, 1,319,517 Output Tokens
+🔤 5,513,122 Input Tokens, 952,340 Output Tokens
 
-💵 $111.31 Estimated AI Cost This Week
+💵 $84.33 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 190 AI Prompts
+🧠 23 AI Sessions, 146 AI Prompts
 
-Opus                     14,821 lines        █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     10,659 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.32% of written lines came from AI
-📚 Verbose Prompter — average 3,124 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 5.75% of changed lines were hand-edited
+🤖 AI-Driven — 92.28% of written lines came from AI
+📚 Verbose Prompter — average 2,851 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 7.82% of changed lines were hand-edited
 ```
 
 
- Last Updated on 19/12/2026 20:08:51 UTC
+ Last Updated on 20/12/2026 20:33:40 UTC
 <!--END_SECTION:waka-->
 
 ---
