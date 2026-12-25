@@ -60,11 +60,11 @@ I'm a programmer at [Vernoss](https://www.vernoss.com), and I like backend work 
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs               ███████████░░░░░░░░░░░░░░   42.72 % 
-Java                     1 hr 34 mins        ████████░░░░░░░░░░░░░░░░░   33.44 % 
-Bash                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
-Java Properties          20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
+Markdown                 2 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   41.38 % 
+Java                     1 hr 34 mins        ███████░░░░░░░░░░░░░░░░░░   28.20 % 
+Bash                     1 hr 5 mins         █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+Java Properties          20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
 ```
 
 
