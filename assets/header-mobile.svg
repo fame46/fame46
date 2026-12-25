@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 330" width="390" height="330" role="img" aria-labelledby="t d">
+<title id="t">Fahmi Yahya, backend developer</title>
+<desc id="d">A Go service saves to MongoDB and publishes to RabbitMQ, where Spring Boot picks up the message and stores its result in Redis.</desc>
+<style>
+  text { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #fff }
+  .label { font-size: 14.5px; font-weight: 600; text-anchor: middle }
+  .box { fill: #1d3fbb; stroke: #fff; stroke-width: 1.5 }
+  .wire { fill: none; stroke: #8fa6f5; stroke-width: 1.5 }
+  .dot { fill: #ffb627 }
+  /* At rest the dots sit mid-wire, so the still image reads the same */
+  .save { transform: translate(0, 43px) }
+  .queue { transform: translate(59.5px, 0) }
+  @media (prefers-reduced-motion: no-preference) {
+    .save { animation: save 6s ease-in-out infinite }
+    .queue { animation: queue 6s ease-in-out infinite }
+  }
+  @keyframes save {
+    0% { transform: translate(0, 0) }
+    25%, 100% { transform: translate(0, 86px) }
+  }
+  @keyframes queue {
+    0%, 10% { transform: translate(0, 0) }
+    32%, 40% { transform: translate(119px, 0) }
+    62%, 70% { transform: translate(238px, 0) }
+    92%, 100% { transform: translate(238px, 86px) }
+  }
+</style>
+<rect width="390" height="330" rx="12" fill="#1d3fbb"/>
+<text x="28" y="72" font-size="44" font-weight="700" letter-spacing="-1">Fahmi Yahya</text>
+<text x="29" y="106" font-size="21">Backend developer</text>
+<text x="29" y="133" font-size="16" style="fill:#c9d4fb">Java, Go and Node.js</text>
+<path class="wire" d="M76 280V194H314V280"/>
+<circle class="dot save" cx="76" cy="194" r="6"/>
+<circle class="dot queue" cx="76" cy="194" r="6"/>
+<g>
+  <rect class="box" x="28" y="172" width="96" height="44" rx="6"/>
+  <text class="label" x="76" y="199.075">Go</text>
+  <rect class="box" x="147" y="172" width="96" height="44" rx="6"/>
+  <text class="label" x="195" y="199.075">RabbitMQ</text>
+  <rect class="box" x="266" y="172" width="96" height="44" rx="6"/>
+  <text class="label" x="314" y="199.075">Spring Boot</text>
+  <rect class="box" x="28" y="258" width="96" height="44" rx="6"/>
+  <text class="label" x="76" y="285.075">MongoDB</text>
+  <rect class="box" x="266" y="258" width="96" height="44" rx="6"/>
+  <text class="label" x="314" y="285.075">Redis</text>
+</g>
+</svg>

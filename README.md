@@ -1,182 +1,71 @@
-<h1 align="center">Hi there, I'm Fahmi Yahya 👋</h1>
-<h3 align="center">Backend Developer | Java • Go • Node.js</h3>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
+  <img src="assets/header.svg" width="100%" alt="Fahmi Yahya, backend developer working with Java, Go and Node.js" />
+</picture>
 
----
+I'm a programmer at [Vernoss](https://www.vernoss.com), and I like backend work best: designing a clean service, then making it hold up as it grows. I'm also building a side project and I'm open to collaborating. Away from the keyboard, I swim.
 
-## 🚀 About Me
+**[Portfolio](https://fahmiyahya46.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/fahmi-yahya-fame46)**
 
-I'm a passionate **Backend Developer** who loves building robust, scalable, and impactful software.  
-Technology excites me, and I enjoy exploring new tools, writing clean architecture, and solving real-world problems.
+## Tech stack
 
-- 🔭 Currently working on a **side project**
-- 👯 Looking to collaborate with other developers
-- ⚡ Fun fact: I love **swimming** and making random fun projects 😋
-- 🧱 Programmer [Vernoss](https://www.vernoss.com)
-- 🔍 More About me [fahmiyahya](https://fahmiyahya46.vercel.app)
-
----
-
-## 🔗 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/fahmi-yahya-fame46">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 🧰 Tech Stack
-
-<table align="center">
+<table>
   <tr>
-    <td align="left" valign="middle"><b>💻&nbsp;Languages</b></td>
-    <td align="left" valign="middle">
-      <a href="https://dev.java/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
-      <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" /></a>
-      <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+    <td><b>Languages</b></td>
+    <td>
+      <a href="https://dev.java/"><img src="https://img.shields.io/badge/Java-2b3245?style=flat-square&logo=openjdk&logoColor=white" height="24" alt="Java" /></a>
+      <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-2b3245?style=flat-square&logo=go&logoColor=white" height="24" alt="Go" /></a>
+      <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-2b3245?style=flat-square&logo=nodedotjs&logoColor=white" height="24" alt="Node.js" /></a>
     </td>
   </tr>
   <tr>
-    <td align="left" valign="middle"><b>⚙️&nbsp;Backend</b></td>
-    <td align="left" valign="middle">
-      <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" /></a>
-      <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" /></a>
-      <a href="https://gofiber.io/"><img src="https://img.shields.io/badge/Go_Fiber-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go Fiber" /></a>
+    <td><b>Frameworks</b></td>
+    <td>
+      <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-2b3245?style=flat-square&logo=springboot&logoColor=white" height="24" alt="Spring Boot" /></a>
+      <a href="https://gofiber.io/"><img src="https://img.shields.io/badge/Go_Fiber-2b3245?style=flat-square&logo=go&logoColor=white" height="24" alt="Go Fiber" /></a>
+      <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express.js-2b3245?style=flat-square&logo=express&logoColor=white" height="24" alt="Express.js" /></a>
     </td>
   </tr>
   <tr>
-    <td align="left" valign="middle"><b>🗄️&nbsp;Databases</b></td>
-    <td align="left" valign="middle">
-      <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-      <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
-      <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /></a>
-      <a href="https://www.couchbase.com/"><img src="https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white" alt="Couchbase" /></a>
-      <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /></a>
+    <td><b>Databases</b></td>
+    <td>
+      <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-2b3245?style=flat-square&logo=postgresql&logoColor=white" height="24" alt="PostgreSQL" /></a>
+      <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-2b3245?style=flat-square&logo=mysql&logoColor=white" height="24" alt="MySQL" /></a>
+      <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-2b3245?style=flat-square&logo=mongodb&logoColor=white" height="24" alt="MongoDB" /></a>
+      <a href="https://www.couchbase.com/"><img src="https://img.shields.io/badge/Couchbase-2b3245?style=flat-square&logo=couchbase&logoColor=white" height="24" alt="Couchbase" /></a>
+      <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-2b3245?style=flat-square&logo=redis&logoColor=white" height="24" alt="Redis" /></a>
     </td>
   </tr>
   <tr>
-    <td align="left" valign="middle"><b>📨&nbsp;Messaging</b></td>
-    <td align="left" valign="middle">
-      <a href="https://www.rabbitmq.com/"><img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" /></a>
+    <td><b>Messaging</b></td>
+    <td>
+      <a href="https://www.rabbitmq.com/"><img src="https://img.shields.io/badge/RabbitMQ-2b3245?style=flat-square&logo=rabbitmq&logoColor=white" height="24" alt="RabbitMQ" /></a>
     </td>
   </tr>
   <tr>
-    <td align="left" valign="middle"><b>🛠️&nbsp;Tools</b></td>
-    <td align="left" valign="middle">
-      <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
-      <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <td><b>Tools</b></td>
+    <td>
+      <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2b3245?style=flat-square&logo=docker&logoColor=white" height="24" alt="Docker" /></a>
+      <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-2b3245?style=flat-square&logo=git&logoColor=white" height="24" alt="Git" /></a>
     </td>
   </tr>
 </table>
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fame46&theme=radical" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fame46&theme=radical" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fame46&theme=radical&utcOffset=7" height="180" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fame46&theme=radical&cache_seconds=86400" height="180" />
-</p>
-
----
-
-## ⏱ WakaTime Stats
+## Coding activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-594%20hrs%2059%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-255%20hrs%201%20min-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.15%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                5999 commits        ██████░░░░░░░░░░░░░░░░░░░   24.71 % 
-🌆 Daytime                13043 commits       █████████████░░░░░░░░░░░░   53.73 % 
-🌃 Evening                3678 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
-🌙 Night                  1554 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   4476 commits        █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-Tuesday                  3895 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Wednesday                5588 commits        ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
-Thursday                 5354 commits        ██████░░░░░░░░░░░░░░░░░░░   22.06 % 
-Friday                   3385 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
-Saturday                 562 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
-Sunday                   1014 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
-```
-
+![Code Time](http://img.shields.io/badge/Code%20Time-594%20hrs%2059%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
-🕑︎ Time Zone: Asia/Jakarta
-
 💬 Programming Languages: 
 Markdown                 2 hrs               ███████████░░░░░░░░░░░░░░   42.72 % 
 Java                     1 hr 34 mins        ████████░░░░░░░░░░░░░░░░░   33.44 % 
 Bash                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
 Java Properties          20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
 Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
-
-🔥 Editors: 
-Claude Code              3 hrs 58 mins       █████████████████████░░░░   84.47 % 
-VS Code                  43 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
-
-🐱‍💻 Projects: 
-loyalty-backend-app      1 hr 49 mins        ██████████░░░░░░░░░░░░░░░   38.69 % 
-reward-voucher-backend-se1 hr 17 mins        ███████░░░░░░░░░░░░░░░░░░   27.39 % 
-Pesona Sang Pewaris Dikel51 mins             █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
-perpustakaan-web-apps    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
-HannaCreativeStudio      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
-
-💻 Operating System: 
-Windows                  4 hrs 42 mins       █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 3 hrs 58 mins (84.54%)
-
-✍️ 344 lines written by AI, 3 lines written by hand (99.14% AI-written)
-
-🔤 1,733,229 Input Tokens, 273,303 Output Tokens
-
-💵 $20.62 Estimated AI Cost This Week
-
-🧠 10 AI Sessions, 56 AI Prompts
-
-Opus                     347 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.14% of written lines came from AI
-📄 Detailed Prompter — average 800 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 8.2% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 21:56:06 UTC
 <!--END_SECTION:waka-->
-
----
-
-<p align="center">
-  <i>clean backend code by <b>Fahmi Yahya</b></i>
-</p>
