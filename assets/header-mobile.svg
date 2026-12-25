@@ -13,6 +13,12 @@
   @media (prefers-reduced-motion: no-preference) {
     .save { animation: save 6s ease-in-out infinite }
     .queue { animation: queue 6s ease-in-out infinite }
+    .box { animation: 6s linear infinite }
+    .go { animation-name: go }
+    .mongo { animation-name: mongo }
+    .rabbit { animation-name: rabbit }
+    .spring { animation-name: spring }
+    .redis { animation-name: redis }
   }
   @keyframes save {
     0% { transform: translate(0, 0) }
@@ -24,6 +30,32 @@
     62%, 70% { transform: translate(238px, 0) }
     92%, 100% { transform: translate(238px, 86px) }
   }
+  /* Each box lights up while a message is in it */
+  @keyframes go {
+    0%, 10% { stroke: #ffb627; stroke-width: 3.5 }
+    17%, 96% { stroke: #fff; stroke-width: 1.5 }
+    100% { stroke: #ffb627; stroke-width: 3.5 }
+  }
+  @keyframes mongo {
+    0%, 18% { stroke: #fff; stroke-width: 1.5 }
+    22%, 32% { stroke: #ffb627; stroke-width: 3.5 }
+    40%, 100% { stroke: #fff; stroke-width: 1.5 }
+  }
+  @keyframes rabbit {
+    0%, 25% { stroke: #fff; stroke-width: 1.5 }
+    29%, 40% { stroke: #ffb627; stroke-width: 3.5 }
+    47%, 100% { stroke: #fff; stroke-width: 1.5 }
+  }
+  @keyframes spring {
+    0%, 55% { stroke: #fff; stroke-width: 1.5 }
+    59%, 70% { stroke: #ffb627; stroke-width: 3.5 }
+    77%, 100% { stroke: #fff; stroke-width: 1.5 }
+  }
+  @keyframes redis {
+    0%, 85% { stroke: #fff; stroke-width: 1.5 }
+    89%, 96% { stroke: #ffb627; stroke-width: 3.5 }
+    100% { stroke: #fff; stroke-width: 1.5 }
+  }
 </style>
 <rect width="390" height="330" rx="12" fill="#1d3fbb"/>
 <text x="28" y="72" font-size="44" font-weight="700" letter-spacing="-1">Fahmi Yahya</text>
@@ -33,15 +65,15 @@
 <circle class="dot save" cx="76" cy="194" r="6"/>
 <circle class="dot queue" cx="76" cy="194" r="6"/>
 <g>
-  <rect class="box" x="28" y="172" width="96" height="44" rx="6"/>
+  <rect class="box go" x="28" y="172" width="96" height="44" rx="6"/>
   <text class="label" x="76" y="199.075">Go</text>
-  <rect class="box" x="147" y="172" width="96" height="44" rx="6"/>
+  <rect class="box rabbit" x="147" y="172" width="96" height="44" rx="6"/>
   <text class="label" x="195" y="199.075">RabbitMQ</text>
-  <rect class="box" x="266" y="172" width="96" height="44" rx="6"/>
+  <rect class="box spring" x="266" y="172" width="96" height="44" rx="6"/>
   <text class="label" x="314" y="199.075">Spring Boot</text>
-  <rect class="box" x="28" y="258" width="96" height="44" rx="6"/>
+  <rect class="box mongo" x="28" y="258" width="96" height="44" rx="6"/>
   <text class="label" x="76" y="285.075">MongoDB</text>
-  <rect class="box" x="266" y="258" width="96" height="44" rx="6"/>
+  <rect class="box redis" x="266" y="258" width="96" height="44" rx="6"/>
   <text class="label" x="314" y="285.075">Redis</text>
 </g>
 </svg>
