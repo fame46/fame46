@@ -90,14 +90,6 @@ Technology excites me, and I enjoy exploring new tools, writing clean architectu
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/fame46/fame46/output/snake.svg" />
-</p>
-
----
-
 ## ⏱ WakaTime Stats
 
 <!--START_SECTION:waka-->
